@@ -8,4 +8,13 @@ An e-commerce system built with **TypeScript** and **Javascript** that fetches p
 - Converts API data into **Product class instances**
 - Displays product details using class methods
 - Handles errors gracefully using custom error classes
-- Calculates tax (if `TaxCalculator` is implemented)
+- Calculates tax 
+-Calculate Discount
+
+## Clone the repository:
+git clone https://github.com/hasnasalah/e-commerce-system
+npm init -y
+npm install typescript @types/node --save-dev
+npx tsc --init
+ npx tsc
+ node dist/index.js
