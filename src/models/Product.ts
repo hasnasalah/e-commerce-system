@@ -18,12 +18,12 @@ export class Product{
         this.price=price;
         this.discountPercentage=discountPercentage;
       }
-displayDetails(){
+displayDetails():string{
 return `ID: ${this.id}\n Title: ${this.title}\n Description: ${this.description}\n Caterory: ${this.category}\n Price: ${this.getFinalPrice().toFixed(2)}\n Discount: ${this.discountPercentage}  `}
-getPriceWithDiscount(){
+getPriceWithDiscount():number{
      return this.price+calculateDiscount(this.price,this.discountPercentage);
 }
-getFinalPrice(){
+getFinalPrice():number{
    if(this.category==="groceries"){
     return this.getPriceWithDiscount()+taxedPrice(this.price,this.groceryTax);
    } 
