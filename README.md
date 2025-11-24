@@ -2,7 +2,7 @@
 
 ## Overview
 
-An e-commerce system built with **TypeScript** and **Javascript** that fetches product data from an API and creates instances of a `Product` class.
+An e-commerce system built with **TypeScript**,**Html**,**Css** and **Javascript** that fetches product data from an API and creates instances of a `Product` class Also Added Feature Display Products Using User Interface.
 
 ## Features:
 
@@ -12,6 +12,7 @@ An e-commerce system built with **TypeScript** and **Javascript** that fetches p
 - Handles errors gracefully using custom error classes
 - Calculates tax 
 -Calculate Discount
+- Use Html and Css to display data fetched from API in a User Interface.
 
 ## Clone the repository:
 git clone https://github.com/hasnasalah/e-commerce-system
