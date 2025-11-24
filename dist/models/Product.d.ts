@@ -7,7 +7,8 @@ export declare class Product {
     discountPercentage: number;
     groceryTax: number;
     otherTx: number;
-    constructor(id: number, title: string, description: string, category: string, price: number, discountPercentage: number);
+    images: string;
+    constructor(id: number, title: string, description: string, category: string, price: number, discountPercentage: number, image: string);
     displayDetails(): string;
     getPriceWithDiscount(): number;
     getFinalPrice(): number;

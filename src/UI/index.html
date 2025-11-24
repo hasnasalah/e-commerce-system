@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce System</title>
+    <link rel="stylesheet" href="./styles.css"/>
+    <script type="module" src="../../dist/UI/app.js"></script>
+</head>
+<body>
+    <header>
+         <div class="logo">
+            <img src="./pics/logo.png" alt="logo"/>
+        </div>
+       <nav class="nav-bar" role="navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#Products">Products</a></li>
+                <li><a href="#cart">Cart</a></li>
+            </ul>
+        </nav>  
+        <nav class="responsive-bar" role="navigation">
+             <select>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#Products">Products</a></li>
+                <li><a href="#cart">Cart</a></li>
+            </select>
+        </nav>
+        <div class="cart-icon">
+        <img src="./pics/cart.png" alt="cart"/>
+    </div>
+    </header>
+<main>
+<section id="products">
+<button>Explore All Products</button>
+</section>
+<section id="display-ul"> 
+    <div class="category" style="display:none">
+     <select id="Category"> 
+        <option value="">Filter By Category</option> 
+        <option id="beauty" value="Beauty">beauty</option> 
+    <option id="groceries" value="Groceries">beauty</option>
+     <option id="other" value="Other">other</option>
+     </select> 
+    </div>
+<section id="display-ul">
+    <ul id="ul" class="display:none" >
+
+    </ul>
+    
+</section>
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="footer">
+  <div class="footer-content">
+    
+    <div class="footer-logo">
+      <img src="./pics/logo.png" alt="logo">
+      <p>Your trusted store for quality products.</p>
+    </div>
+
+    <div class="footer-social">
+      <h4>Stay Tuned</h4>
+      <div class="icons">
+        <img src="./pics/facebook.png" alt="fb">
+        <img src="./pics/instagram.png" alt="ig">
+        <img src="./pics/twitter.png" alt="tw">
+      </div>
+    </div>
+
+  </div>
+
+  <p class="footer-bottom">© 2025 E-Commerce System — All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

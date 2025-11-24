@@ -13,7 +13,7 @@ async function getProductData() {
         const result = await response.json();
         const products = [];
         for (const item of result.products) {
-            const product = new Product_js_1.Product(item.id, item.title, item.description, item.category, item.price, item.discountPercentage);
+            const product = new Product_js_1.Product(item.id, item.title, item.description, item.category, item.price, item.discountPercentage, item.images);
             products.push(product);
         }
         return products;

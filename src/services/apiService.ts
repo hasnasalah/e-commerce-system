@@ -13,7 +13,7 @@ export async function getProductData():Promise<Product[]>{
     const result = await response.json();
     const products:Product[]=[];
      for (const item of result.products) {
-      const product = new Product(item.id,item.title,item.description,item.category,item.price,item.discountPercentage);
+      const product = new Product(item.id,item.title,item.description,item.category,item.price,item.discountPercentage,item.images);
       products.push(product);
     }
     return products;

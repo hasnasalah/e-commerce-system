@@ -10,13 +10,15 @@ export class Product{
       discountPercentage:number;
       groceryTax:number=0.03;
       otherTx:number=0.0475;
-      constructor(id:number,title:string,description:string,category:string,price:number,discountPercentage:number){
+      images:string;
+      constructor(id:number,title:string,description:string,category:string,price:number,discountPercentage:number,image:string){
         this.id=id;
         this.title=title;
         this.description=description;
         this.category=category;
         this.price=price;
         this.discountPercentage=discountPercentage;
+        this.images=image;
       }
 displayDetails():string{
 return `ID: ${this.id}\n Title: ${this.title}\n Description: ${this.description}\n Caterory: ${this.category}\n Price: ${this.getFinalPrice().toFixed(2)}\n Discount: ${this.discountPercentage}  `}

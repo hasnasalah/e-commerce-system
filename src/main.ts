@@ -1,5 +1,5 @@
 import { Product } from "./models/Product.js";
-import {getProductData} from "./services/apiSevice.js"
+import {getProductData} from "./services/apiService.js"
 
 async function diplayData(){
     const products: Product[] = await getProductData();
@@ -15,7 +15,6 @@ async function diplayData(){
     catch(error:any){
        console.error("Error:", error.message);
     }
-
 
 }
 diplayData();
